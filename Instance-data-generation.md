@@ -53,3 +53,45 @@ CimPal reads the RDFS artifact that ENTSO-E publishes which represents the schem
 4.  Click on Create XLS template
 
 <img width="871" height="693" alt="image_xml_template" src="https://github.com/user-attachments/assets/3a9c85fa-5ae8-42f6-b386-6761dbf862e8" />
+
+5.  Select the RDFS that you want to (note that the ENTSO-E [Application Profile Library](https://www.entsoe.eu/data/cim/cim-for-grid-models-exchange/#_Application_Profiles_Library) contains all the CIM artifacts (SHACL and RDFS))
+
+    - The Header RDFS must always be selected
+
+    - Additionally, one can select several other RDFSs (i.e., AssessedElement, RemedialAction, etc.)
+
+6.  Save the Excel template in a location.
+
+7.  You have now an Excel template that you can use to populate the data.
+
+    - You need to manually copy and paste the class name of the Header class from column D to column E first empty row
+
+#### Importing Excel template, populating and export new CIMXML
+
+1.  Launch CimPal (the .exe file you download from [GitHub](https://github.com/griddigit-ci/CimPal))
+
+    - Please, note that you need a Java installation in your machine
+
+2.  Go to the tab "Generate Instance Data"
+
+4.  Click on the "Create CIMXML dataset based on xlsx template" to open section
+
+5.  Make sure that:
+
+    - The method is set to "Advanced template"
+
+    - The "strip declaration of unused prefixes" is selected if you want just the used prefixes to be listed in the export
+
+    - The "sorting options" is set according your preference.
+
+    - The "Export extensions" to be selected if you have them in the template and you want to include it in the export
+
+6.  Click on XLS template row -> Browse
+
+    - You can select as many Excel templates files as you want
+
+7.  Click on Create.
+
+8.  Save the CIMXML in your preferred location.
+
+    - If you selected, for instance, two XLS templates in step 4, CimPal will produce two CIMXML files.
