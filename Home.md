@@ -13,7 +13,7 @@ It works on three kinds of artefact and on the relationships between them:
 | **SHACL constraint sets** | The executable rules that decide whether a dataset conforms to a profile. |
 | **RDF instance datasets** | The exchanged models: CGMES IGM / CGM, reference and boundary data, Network Codes datasets. |
 
-New here? Start with [[Installation]] and [[Getting-Started]]. A worked example of template-based data creation is in [[Instance-data-generation]]; the original entry page is [[Users-Manual]].
+New here? Start with [[Installation]] and [[Getting-Started]].
 
 ## GUI reference
 

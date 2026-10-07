@@ -2,8 +2,6 @@
 **[[Installation]]**
 **[[Getting-Started]]**
 **[[Workflows]]**
-**[[Instance-data-generation]]**
-**[[Users-Manual]]**
 
 **Quick actions**
 - [[GUI-Visualisation]]

@@ -14,11 +14,11 @@ CimPal removes the hand-work from the recurring jobs in CIM standardisation and 
 
 | Form | How |
 |---|---|
-| Desktop app | Download `CimPal.exe` or `CimPal.jar` from the [releases page](https://github.com/griddigit-ci/CimPal/releases). The JAR needs Java 25. |
+| Desktop app | See [[Installation]]. Needs Java 25. |
 | CLI | `java -jar CimPal-CLI.jar <command> [options]` (Java 25), see [[CLI-Overview]]. |
 | Docker | `docker run --rm -v "C:\Data:/data" ghcr.io/griddigit-ci/cimpal:latest <command>`, see [[CLI-Docker]]. |
 
-Detailed installation and sizing guidance is in the repository's `docs/guide/` folder.
+Full steps are on [[Installation]]; sizing guidance is in the repository's `docs/guide/` folder.
 
 ## Using the GUI window
 
