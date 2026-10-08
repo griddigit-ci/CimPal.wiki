@@ -1,7 +1,6 @@
 **[[Home]]**
 **[[Installation]]**
 **[[Getting-Started]]**
-**[[Workflows]]**
 
 **Quick actions**
 - [[GUI-Visualisation]]
