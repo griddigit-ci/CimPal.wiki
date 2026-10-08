@@ -56,5 +56,4 @@ Full steps are on [[Installation]]; sizing guidance is in the repository's `docs
 
 ## Where next
 
-- Follow an end-to-end scenario in [[Workflows]].
 - Pick a tool from [[Home]].
