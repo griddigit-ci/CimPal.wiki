@@ -48,10 +48,6 @@ Start with [[CLI-Overview]] (how to run, exit codes, config files).
 
 Deployment: [[CLI-Docker]] · [[CLI-CI-Pipeline]]
 
-## Workflows
-
-Step-by-step end-to-end scenarios that combine several tools: [[Workflows]].
-
 ## More documentation
 
 - In-app help: press **F1** or use *Help ▸ Help Contents*.
